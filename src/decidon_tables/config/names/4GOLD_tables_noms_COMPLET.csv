@@ -1,0 +1,125 @@
+year,assembly,type,first_folio_url,last_folio_url,commentaires,to_scrap
+Session extraordinaire 1880,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095579h/f19.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095579h/f46.item,,yes
+1881,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095579h/f251.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095579h/f263.item,,yes
+1882,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k20955805/f129.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955805/f144.item,,yes
+1882,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k20955805/f159.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955805/f185.item,,yes
+1883,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095581k/f139.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095581k/f161.item,,yes
+1883,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095581k/f177.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095581k/f202.item,,yes
+1884,assemblée nationale,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955820/f117.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955820/f120.item,,yes
+1884,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k20955820/f125.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955820/f143.item,,yes
+1884,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k20955820/f165.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955820/f199.item,,yes
+1885,assemblée nationale,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095583d/f112.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095583d/f112.item,,yes
+1885,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095583d/f112.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095583d/f132.item,,yes
+1885,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k2095583d/f149.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095583d/f173.item,,yes
+1886,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095584t/f97.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095584t/f120.item,,yes
+1886,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095584t/f129.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095584t/f156.item,,yes
+1887,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955857/f83.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955857/f111.item,,yes
+1887,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955857/f137.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955857/f159.item,,yes
+1888,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095586n/f83.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095586n/f111.item,,yes
+1888,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095586n/f131.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095586n/f168.item,,yes
+1889,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955872/f107.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955872/f124.item,,yes
+1889,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955872/f135.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955872/f167.item,,yes
+1890,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095588g/f81.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095588g/f104.item,,yes
+1890,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095588g/f113.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095588g/f149.item,,yes
+1891,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095589w/f87.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095589w/f113.item,,yes
+1891,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095589w/f119.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095589w/f148.item,,yes
+1892,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095590j/f85.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095590j/f111.item,,yes
+1892,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095590j/f125.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095590j/f140.item,,yes
+1893,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095591z/f95.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095591z/f124.item,,yes
+1893,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095591z/f139.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095591z/f155.item,,yes
+1894,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095592c/f89.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095592c/f114.item,,yes
+1894,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095592c/f131.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095592c/f144.item,,yes
+1895,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095593s/f97.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095593s/f122.item,,yes
+1895,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095593s/f135.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095593s/f149.item,,yes
+1896,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955946/f93.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955946/f112.item,,yes
+1896,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955946/f121.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955946/f131.item,,yes
+1897,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095595m/f107.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095595m/f122.item,,yes
+1897,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095595m/f134.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095595m/f164.item,,yes
+1898,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955961/f71.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955961/f88.item,,yes
+1899,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095597f/f121.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095597f/f134.item,,yes
+1899,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095597f/f157.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095597f/f187.item,,yes
+1900,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095598v/f161.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095598v/f180.item,,yes
+1900,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095598v/f181.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095598v/f215.item,,yes
+1901,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955998/f137.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955998/f154.item,,yes
+1901,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20955998/f167.item,https://gallica.bnf.fr/ark:/12148/bpt6k20955998/f203.item,,yes
+1902,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095600g/f105.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095600g/f118.item,,yes
+1902,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095600g/f131.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095600g/f177.item,,yes
+1903,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095601w/f119.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095601w/f133.item,,yes
+1903,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095601w/f143.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095601w/f180.item,,yes
+1904,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956029/f133.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956029/f174.item,,yes
+1904,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956029/f203.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956029/f220.item,,yes
+1905,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095603q/f125.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095603q/f142.item,,yes
+1905,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095603q/f155.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095603q/f192.item,,yes
+1906,assemblée nationale,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956044/f155.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956044/f155.item,,yes
+1906,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956044/f157.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956044/f178.item,,yes
+1906,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956044/f191.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956044/f251.item,,yes
+1907,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095605j/f73.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095605j/f92.item,,yes
+1907,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095605j/f105.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095605j/f146.item,,yes
+1908,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095606z/f72.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095606z/f89.item,,yes
+1908,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095606z/f102.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095606z/f142.item,,yes
+1909,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095607c/f75.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095607c/f94.item,,yes
+1909,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095607c/f104.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095607c/f150.item,,yes
+1910,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095608s/f77.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095608s/f96.item,,yes
+1910,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095608s/f109.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095608s/f176.item,,yes
+1911,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956096/f85.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956096/f107.itemm,,yes
+1911,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k20956096/f121.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956096/f200.item,,yes
+1912,sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095610v/f75.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095610v/f96.item,,yes
+1912,chambre,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k2095610v/f109.item,https://gallica.bnf.fr/ark:/12148/bpt6k2095610v/f184.item,,yes
+1913,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k20956118/f77.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956118/f85.item,,yes
+1913,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k20956118/f87.item,https://gallica.bnf.fr/ark:/12148/bpt6k20956118/f108.item,,yes
+1914,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6319525j/f77.item,https://gallica.bnf.fr/ark:/12148/bpt6k6319525j/f83.item,,yes
+1914,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6319525j/f85.item,https://gallica.bnf.fr/ark:/12148/bpt6k6319525j/f108.item,,yes
+1915,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6356001k/f67.item,https://gallica.bnf.fr/ark:/12148/bpt6k6356001k/f72.item,,yes
+1915,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6356001k/f75.item,https://gallica.bnf.fr/ark:/12148/bpt6k6356001k/f91.item,,yes
+1916,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k63649339/f65.item,https://gallica.bnf.fr/ark:/12148/bpt6k63649339/f71.item,,yes
+1916,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k63649339/f73.item,https://gallica.bnf.fr/ark:/12148/bpt6k63649339/f95.item,,yes
+1916,chambre et sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k63649339/f97.item,https://gallica.bnf.fr/ark:/12148/bpt6k63649339/f141.item,,yes
+1917,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6357358q/f77.item,https://gallica.bnf.fr/ark:/12148/bpt6k6357358q/f86.item,,yes
+1917,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6357358q/f87.item,https://gallica.bnf.fr/ark:/12148/bpt6k6357358q/f118.item,,yes
+1918,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6373641s/f89.item,https://gallica.bnf.fr/ark:/12148/bpt6k6373641s/f96.item,,yes
+1918,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6373641s/f97.item,https://gallica.bnf.fr/ark:/12148/bpt6k6373641s/f126.item,,yes
+1919,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6355876r/f113.item,https://gallica.bnf.fr/ark:/12148/bpt6k6355876r/f126.item,,yes
+1919,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6355876r/f129.item,https://gallica.bnf.fr/ark:/12148/bpt6k6355876r/f179.item,,yes
+1916,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6355876r/f181.item,https://gallica.bnf.fr/ark:/12148/bpt6k6355876r/f182.item,,yes
+1920,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6438616d/f132.item,https://gallica.bnf.fr/ark:/12148/bpt6k6438616d/f150.item,,yes
+1920,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6438616d/f152.item,https://gallica.bnf.fr/ark:/12148/bpt6k6438616d/f185.item,,yes
+1921,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6514022h/f119.item,https://gallica.bnf.fr/ark:/12148/bpt6k6514022h/f137.item,,yes
+1921,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6514022h/f138.item,https://gallica.bnf.fr/ark:/12148/bpt6k6514022h/f176.item,,yes
+1922,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6448127r/f113.item,https://gallica.bnf.fr/ark:/12148/bpt6k6448127r/f129.item,,yes
+1922,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6448127r/f133.item,https://gallica.bnf.fr/ark:/12148/bpt6k6448127r/f166.item,,yes
+1923,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6464781x/f111.item,https://gallica.bnf.fr/ark:/12148/bpt6k6464781x/f128.item,changement de mise en page ?,yes
+1923,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6464781x/f129.item,https://gallica.bnf.fr/ark:/12148/bpt6k6464781x/f168.item,,yes
+1924,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6478547q/f111.item,https://gallica.bnf.fr/ark:/12148/bpt6k6478547q/f126.item,,yes
+1924,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6478547q/f127.item,https://gallica.bnf.fr/ark:/12148/bpt6k6478547q/f174.item,,yes
+1924,chambre et sénat,noms et matières,https://gallica.bnf.fr/ark:/12148/bpt6k6478547q/f175.item,https://gallica.bnf.fr/ark:/12148/bpt6k6478547q/f246.item,,yes
+1925,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6501550b/f133.item,https://gallica.bnf.fr/ark:/12148/bpt6k6501550b/f149.item,,yes
+1925,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6501550b/f151.item,https://gallica.bnf.fr/ark:/12148/bpt6k6501550b/f190.item,,yes
+1926,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6519037h/f161.item,https://gallica.bnf.fr/ark:/12148/bpt6k6519037h/f177.item,je pense qu'il manque au moins une page,yes
+1926,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6519037h/f179.item,https://gallica.bnf.fr/ark:/12148/bpt6k6519037h/f216.item,,yes
+1927,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65288236/f133.item,https://gallica.bnf.fr/ark:/12148/bpt6k65288236/f147.item,,yes
+1927,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65288236/f149.item,https://gallica.bnf.fr/ark:/12148/bpt6k65288236/f182.item,,yes
+1928,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65348430/f149.item,https://gallica.bnf.fr/ark:/12148/bpt6k65348430/f163.item,,yes
+1928,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65348430/f165.item,https://gallica.bnf.fr/ark:/12148/bpt6k65348430/f196.item,,yes
+1929,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6540032g/f161.item,https://gallica.bnf.fr/ark:/12148/bpt6k6540032g/f171.item,,yes
+1929,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6540032g/f173.item,https://gallica.bnf.fr/ark:/12148/bpt6k6540032g/f202.item,,yes
+1930,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6539778d/f168.item,https://gallica.bnf.fr/ark:/12148/bpt6k6539778d/f180.item,,yes
+1930,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6539778d/f182.item,https://gallica.bnf.fr/ark:/12148/bpt6k6539778d/f205.item,,yes
+1931,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65430703/f161.item,https://gallica.bnf.fr/ark:/12148/bpt6k65430703/f174.item,,yes
+1931,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65430703/f175.item,https://gallica.bnf.fr/ark:/12148/bpt6k65430703/f205.item,,yes
+1932,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65466896/f169.item,https://gallica.bnf.fr/ark:/12148/bpt6k65466896/f180.item,,yes
+1932,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65466896/f181.item,https://gallica.bnf.fr/ark:/12148/bpt6k65466896/f212.item,,yes
+1933,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65447146/f151.item,https://gallica.bnf.fr/ark:/12148/bpt6k65447146/f168.item,,yes
+1933,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65447146/f169.item,https://gallica.bnf.fr/ark:/12148/bpt6k65447146/f205.item,,yes
+1917,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65447146/f207.item,https://gallica.bnf.fr/ark:/12148/bpt6k65447146/f207.item,,yes
+1934,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65472983/f159.item,https://gallica.bnf.fr/ark:/12148/bpt6k65472983/f172.item,,yes
+1934,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65472983/f173.item,https://gallica.bnf.fr/ark:/12148/bpt6k65472983/f200.item,,yes
+1935,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6547254x/f177.item,https://gallica.bnf.fr/ark:/12148/bpt6k6547254x/f187.item,,yes
+1935,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6547254x/f189.item,https://gallica.bnf.fr/ark:/12148/bpt6k6547254x/f213.item,,yes
+1936,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6584037w/f172.item,https://gallica.bnf.fr/ark:/12148/bpt6k6584037w/f189.item,,yes
+1936,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6584037w/f190.item,https://gallica.bnf.fr/ark:/12148/bpt6k6584037w/f229.item,,yes
+1937,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65489856/f191.item,https://gallica.bnf.fr/ark:/12148/bpt6k65489856/f202.item,,yes
+1937,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k65489856/f203.item,https://gallica.bnf.fr/ark:/12148/bpt6k65489856/f225.item,,yes
+1938,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6550634n/f199.item,https://gallica.bnf.fr/ark:/12148/bpt6k6550634n/f207.item,,yes
+1938,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6550634n/f209.item,https://gallica.bnf.fr/ark:/12148/bpt6k6550634n/f228.item,,yes
+1939,sénat,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6569115n/f205.item,https://gallica.bnf.fr/ark:/12148/bpt6k6569115n/f212.item,,yes
+1939,chambre,noms,https://gallica.bnf.fr/ark:/12148/bpt6k6569115n/f213.item,https://gallica.bnf.fr/ark:/12148/bpt6k6569115n/f231.item,,yes

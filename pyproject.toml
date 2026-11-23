@@ -1,0 +1,25 @@
+[project]
+name = "decidon-tables"
+version = "0.1.0"
+description = "Structuration des tables annuelles des débats parlementaires du Journal officiel (1880-1939) : nettoyage de l'OCR, entités par règles, reconstruction de l'index, export JSON."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "TODO" }]
+keywords = ["Journal officiel", "débats parlementaires", "tables", "index", "OCR", "Gallica"]
+dependencies = []
+
+[project.optional-dependencies]
+# téléchargement des images (fetch) et découpe en colonnes (columns) ; le reste est en bibliothèque standard
+acquisition = ["requests>=2.31", "Pillow>=10.0"]
+
+[project.scripts]
+decidon-tables = "decidon_tables.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/decidon_tables"]
